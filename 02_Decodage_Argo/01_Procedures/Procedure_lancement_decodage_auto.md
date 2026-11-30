@@ -190,7 +190,7 @@ Vérifier notamment :
 - La création du répertoire correspondant à chaque numéro WMO.
 - La présence des fichiers NetCDF de profils dans le sous-répertoire `profiles`.
 - La présence des fichiers complémentaires.
-- L'absence de messages d'erreur lors du décodage > `C:\Argo_float_chain\data\output\log`
+- L'absence de messages d'erreur lors du décodage  &rArr; `C:\Argo_float_chain\data\output\log`
 
 
 
