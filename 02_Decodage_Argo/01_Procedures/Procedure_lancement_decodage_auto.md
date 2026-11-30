@@ -4,7 +4,6 @@
 ## 1. Installation du décodeur IFREMER
 
 ### 1.1. Télécharger le décodeur
-
 Le code source du décodeur a été téléchargé depuis SEANOE :
 
 -   Page de téléchargement :
@@ -113,9 +112,9 @@ Déposer les fichiers JSON d'informations sur les flotteurs dans :
 
 `C:\Argo_float_chain\decArgo_20250516_076a\decArgo_config_floats\json_float_info`
 
-Convention de nommage : `WMO_IMEI_info.json`
+<ins>Convention de nommage</ins> : `WMO_IMEI_info.json`
 
-Exemple : `6903014_300234068508780_info.json`
+<ins>Exemple</ins> : `6903014_300234068508780_info.json`
 
 ### 3.2. Métadonnées des flotteurs (JSON)
 
@@ -123,9 +122,9 @@ Déposer les fichiers JSON de métadonnées Iridium SBD dans :
 
 `C:\Argo_float_chain\decArgo_20250516_076a\decArgo_config_floats\json_float_meta_ir_sbd`
 
-Convention : `WMO_meta.json`
+<ins>Convention de nommage</ins> : `WMO_meta.json`
 
-Exemple : `6903014_meta.json`
+<ins>Exemple</ins> : `6903014_meta.json`
 
 ### 3.3. Données Iridium SBD
 
@@ -133,7 +132,7 @@ Déposer les fichiers de données Iridium (`co_*.txt`) dans le sous-répertoire 
 
 `C:\Argo_float_chain\data\cycle\IMEI\`
 
-Exemple : `C:\Argo_float_chain\data\cycle\300234068508780\`
+<ins>Exemple</ins> : `C:\Argo_float_chain\data\cycle\300234068508780\`
 
 **Attention :** les répertoires de données Iridium sont organisés par IMEI et non par numéro WMO.
 
@@ -143,7 +142,7 @@ Déposer les fichiers journaux de synchronisation (`rsync_*.txt`) dans le sous-r
 
 `C:\Argo_float_chain\data\rsync_list\IMEI\`
 
-Exemple : `C:\Argo_float_chain\data\rsync_list\300234068508780\`
+<ins>Exemple</ins> : `C:\Argo_float_chain\data\rsync_list\300234068508780\`
 
 **Attention :** les répertoires de données RSYNC sont organisés par IMEI et non par numéro WMO.
 
@@ -171,7 +170,7 @@ Ouvrir le fichier MATLAB :
 
 Mettre à jour la variable `wmoList` en ajoutant les numéros WMO des flotteurs à traiter.
 
-Exemple :
+<ins>Exemple</ins>:
 
 ```matlab
 wmoList = [6902892 6903014];
