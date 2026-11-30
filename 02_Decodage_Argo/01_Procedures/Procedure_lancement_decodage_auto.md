@@ -1,5 +1,5 @@
 
-# Procédure de décodage des données Argo – Installation et mise à jour
+# &#10004; Procédure de décodage des données Argo – Installation et mise à jour
 
 ## 1. Installation du décodeur IFREMER
 
