@@ -2,7 +2,7 @@
 clear all
 close all
 
-% Recherche du dossier de sortie à partir de l'emplacement
+% Recherche du dossier de sortie Ã  partir de l'emplacement
 % de Control_Argo_chain_vio.m
 
 rootFolder = fileparts(mfilename('fullpath'));
@@ -14,7 +14,7 @@ if ~exist(ncFolder, 'dir')
     error('Dossier de sortie introuvable : %s', ncFolder);
 end
 
-fprintf('Dossier NetCDF utilisé : %s\n\n', ncFolder);
+fprintf('Dossier NetCDF utilisÃ© : %s\n\n', ncFolder);
 
 % Recherche automatique des dossiers WMO
 
@@ -39,7 +39,7 @@ for iFloat = 1:length(floatFolders)
         continue
     end
 
-    fprintf('Tracé des profils du flotteur %s (%d fichiers)\n', wmo, length(files));
+    fprintf('TracÃ© des profils du flotteur %s (%d fichiers)\n', wmo, length(files));
 
     figure;
     set(gcf, 'Color', 'w');
@@ -48,8 +48,8 @@ for iFloat = 1:length(floatFolders)
     hold on;
     grid on;
     box on;
-    title('Profils de température CTD');
-    xlabel('Température (°C)');
+    title('Profils de tempÃ©rature CTD');
+    xlabel('TempÃ©rature (Â°C)');
     ylabel('Pression (dbar)');
     set(gca,'YDir','reverse');
 
@@ -57,8 +57,8 @@ for iFloat = 1:length(floatFolders)
     hold on;
     grid on;
     box on;
-    title('Profils de salinité CTD');
-    xlabel('Salinité');
+    title('Profils de salinitÃ© CTD');
+    xlabel('SalinitÃ©');
     ylabel('Pression (dbar)');
     set(gca,'YDir','reverse');
 
@@ -76,7 +76,7 @@ for iFloat = 1:length(floatFolders)
             T(T == 99999) = NaN;
             S(S == 99999) = NaN;
 
-            % Tracé des profils
+            % TracÃ© des profils
             subplot(1,2,1);
             plot(T,P,'r');
 
@@ -84,7 +84,7 @@ for iFloat = 1:length(floatFolders)
             plot(S,P,'b');
 
         catch
-            fprintf('Fichier ignoré : %s\n', files(k).name);
+            fprintf('Fichier ignorÃ© : %s\n', files(k).name);
         end
     end
 
