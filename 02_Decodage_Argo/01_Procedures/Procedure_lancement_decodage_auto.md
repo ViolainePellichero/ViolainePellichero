@@ -23,6 +23,13 @@ Le répertoire du décodeur doit ainsi être accessible à l'emplacement :
 
 Conserver l'arborescence et les fichiers d'origine IFREMER.
 
+### 1.3. Télécharger les _vio.m
+
+Les 2 scripts lancement du décodeur et affichages visuels des profils décodés sont téléchargeables ici : 
+
+<https://github.com/ViolainePellichero/ViolainePellichero/tree/main/02_Decodage_Argo/02_Scripts_MATLAB/AUTO>
+
+
 ## 2. Préparer l'arborescence de travail
 
 Créer les répertoires complémentaires suivants (s'ils n'existent pas déjà).
