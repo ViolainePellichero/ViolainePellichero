@@ -161,7 +161,7 @@ Vérifier que les chemins d'accès correspondent à l'installation locale :
 - Répertoire des journaux RSYNC (`data\rsync_list`).
 - Répertoires de sortie (`data\output`).
 
-Conserver les autres paramètres du fichier de configuration d'origine IFREMER, notamment `APPLY_RTQC = 0`.
+Conserver les autres paramètres du fichier de configuration d'origine IFREMER
 
 ## 5. Mettre à jour la liste des flotteurs à décoder
 
@@ -189,9 +189,12 @@ Ce script initialise les chemins du décodeur et lance `start_decode_vio`.
 
 Le décodeur traite les flotteurs indiqués dans `wmoList`, à partir des données Iridium et des journaux RSYNC disponibles.
 
+Ce script lance également `Control_Argo_chain_multiple_vio` qui permet de visualiser rapidement les profils de température et de salinité enregistrés par le flotteur donné.
+
+
 ## 7. Vérifier les résultats
 
-À l'issue du traitement, contrôler les messages affichés dans la fenêtre de commande MATLAB et vérifier la présence des fichiers produits dans :
+À l'issue du traitement, contrôler les messages affichés dans la fenêtre de commande de la chaine de traitement et vérifier la présence des fichiers produits dans :
 
 `C:\Argo_float_chain\data\output\nc`
 
@@ -199,8 +202,8 @@ Vérifier notamment :
 - La création du répertoire correspondant à chaque numéro WMO.
 - La présence des fichiers NetCDF de profils dans le sous-répertoire `profiles`.
 - La présence des fichiers complémentaires.
-- L'absence de messages d'erreur lors du décodage.
+- L'absence de messages d'erreur lors du décodage > `C:\Argo_float_chain\data\output\log`
 
-En cas d'erreur du type `Float information file not found`, vérifier en priorité la présence des deux fichiers JSON du flotteur dans les répertoires `json_float_info` et `json_float_meta_ir_sbd`, ainsi que leur nommage et leur correspondance WMO/IMEI.
+
 
 Les fichiers NetCDF produits sont ensuite disponibles pour les étapes de contrôle et d'exploitation des données Argo.
