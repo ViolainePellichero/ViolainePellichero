@@ -27,20 +27,9 @@ Conserver l'arborescence et les fichiers d'origine IFREMER.
 
 Créer les répertoires complémentaires suivants (s'ils n'existent pas déjà).
 
-### 2.1. Répertoires de configuration des flotteurs
+### 2.1. Répertoires de données
 
-Dans `decArgo_20250516_076a`, créer :
-
-```text
-decArgo_config_floats/
-├── json_float_info/
-├── json_float_meta_ir_sbd/
-└── float_dm_buffer_lists/
-```
-
-### 2.2. Répertoires de données
-
-À la racine `C:\Argo_float_chain\`, créer :
+À la racine `C:\Argo_float_chain\`, créer les 10 répertoires suivants:
 
 ```text
 data/
@@ -57,7 +46,7 @@ data/
 
 Les répertoires `cycle` et `rsync_list` accueilleront chacun des sous-répertoires correspondant aux IMEI des flotteurs.
 
-### 2.3. Répertoire des scripts personnels
+### 2.2. Répertoire des scripts personnels
 
 Créer :
 
@@ -65,7 +54,7 @@ Créer :
 
 Ce répertoire accueille les scripts MATLAB personnels de lancement et de contrôle de la chaîne de décodage.
 
-### 2.4. Arborescence finale
+### 2.3. Arborescence finale
 
 L'organisation générale doit être la suivante :
 
